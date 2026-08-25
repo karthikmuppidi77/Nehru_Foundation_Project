@@ -1,0 +1,190 @@
+.programs-section {
+  padding: 6rem 2rem;
+  background-color: #F1E859;
+  color: #1e293b;
+}
+
+.programs-container {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.programs-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 4rem;
+  gap: 2rem;
+}
+
+.programs-title-wrapper {
+  max-width: 1200px;
+}
+
+.telugu-title {
+  font-family: 'Inter', sans-serif;
+  color: #b45309;
+  line-height: 1.3;
+  margin: 0 0 1rem 0;
+}
+
+.telugu-line-1 {
+  display: block;
+  font-size: 2.8rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.telugu-line-2 {
+  display: block;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-top: 0.5rem;
+  white-space: nowrap;
+}
+
+.section-subtitle {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.5rem;
+  color: #475569;
+  margin: 0;
+  font-weight: 600;
+}
+
+.language-toggle {
+  display: flex;
+  gap: 0.5rem;
+  background: #f1f5f9;
+  padding: 0.5rem;
+  border-radius: 100px;
+}
+
+.toggle-btn {
+  border: none;
+  background: transparent;
+  padding: 0.75rem 1.5rem;
+  border-radius: 100px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.toggle-btn.active {
+  background: #0f172a;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.programs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 2rem;
+}
+
+.program-card {
+  background: #FFFCDF;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  padding: 2rem;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  gap: 1.5rem;
+  overflow: hidden;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.program-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05);
+  border-color: #cbd5e1;
+}
+
+.program-icon {
+  font-size: 2rem;
+  background: #fef08a;
+  width: 60px;
+  height: 60px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.program-content {
+  flex: 1;
+  position: relative;
+  z-index: 1;
+}
+
+.program-number {
+  position: absolute;
+  top: -1.5rem;
+  right: -0.5rem;
+  font-family: 'Outfit', sans-serif;
+  font-size: 6rem;
+  font-weight: 800;
+  color: rgba(15, 23, 42, 0.03);
+  z-index: 0;
+  line-height: 1;
+}
+
+.program-text-telugu {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #0F172A;
+  margin: 0 0 1rem 0;
+  font-weight: 500;
+}
+
+.program-text-english {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #0F172A;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .programs-section {
+    padding: 3rem 1rem;
+  }
+
+  .programs-header {
+    margin-bottom: 2rem;
+  }
+
+  .telugu-line-1 {
+    font-size: 1.35rem;
+    white-space: nowrap;
+  }
+
+  .telugu-line-2 {
+    font-size: 0.75rem;
+    white-space: nowrap;
+  }
+
+  .section-subtitle {
+    font-size: 1.2rem;
+    max-width: 220px;
+    margin: 0.5rem auto 0;
+    line-height: 1.3;
+  }
+
+  .programs-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .program-card {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem;
+  }
+}
